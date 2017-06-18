@@ -1,4 +1,4 @@
-[Home](Home.md)
-[Problem analysis](Problem-analysis.md)
-* [Basic assumptions](Basic-assumptions.md)
-* [Content representation](Content-representation.md)
+* [Home](Home)
+* [Problem analysis](Problem-analysis)
+* * [Basic assumptions](Basic-assumptions)
+* * [Content representation](Content-representation)
