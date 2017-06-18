@@ -1,3 +1,3 @@
 # Content represntation
 We may represent text document content in a tree structure:
-![some text](_pics/doc-strcuture.png)
+![some text](_pics/doc-structure.png)
