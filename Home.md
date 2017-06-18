@@ -1,2 +1,3 @@
 Welcome to the colabedit wiki!
-Checkout Problem Analisys section for description of general approach used.
+
+Checkout [Problem Analysis section](Problem-analysis) for description of general approach used.
