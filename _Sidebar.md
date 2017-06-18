@@ -1,4 +1,3 @@
-Home
-Problem analysis
-* Basic assumptions
+# Problem analysis
+* [Basic assumptions](basic assumtions)
 * Content representation
