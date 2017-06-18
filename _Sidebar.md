@@ -1,3 +1,3 @@
 # Problem analysis
-* [Basic assumptions](wiki/Basic-assumptions)
-* [Content representation](wiki/Content-representation)
+* [Basic assumptions](Basic-assumptions)
+* [Content representation](Content-representation)
