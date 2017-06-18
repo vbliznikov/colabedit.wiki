@@ -1,4 +1,4 @@
-# Collaborative editor - problem analysis
+# Collaborative editor - basic assumptions
 Bellow are some basic assumptions.
 ## First. 
 We age going to solve the problem of collaborative __text__ file editing. That is content of the file is a plain text or **mostly** text. **Mostly** text means it might be plain text + some formatting markup around a text.
