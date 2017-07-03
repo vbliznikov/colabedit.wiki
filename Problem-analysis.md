@@ -1,6 +1,6 @@
 ## Basic assumptions
 ### First
-We age going to solve the problem of collaborative _text_ file editing. That is content of the file is a _plain text_ or **mostly** text. **Mostly** text means it might be plain text + some formatting markup around a text.
+We are going to solve the problem of collaborative _text_ file editing. That is content of the file is a _plain text_ or **mostly** text. **Mostly** text means it might be plain text + some formatting markup around a text.
 ### Second
 Collaborative file editing - what does it means? Giving the common sense we may conclude that several people work on a content of the file to evolve and improve it. Successful collaboration means that people should have the minimal interference in their working, typically, working on _different_ parts of the content. So we may safely assume that people working collaboratively **do not have intention** _to screw up the work of others_. To achieve this people should **be aware of changes** made by other participants.
 ### Third
@@ -27,7 +27,7 @@ __*Note: we may allow multiple editing of the same line as a mental experiment, 
 1. Indicate who are working on which line - icon column for each user to indicate the lock level user is holding for a line
 1. Use meanful timeouts for each lock type and lock continuation on subsequent activities
 1. Changes made by the other users should be visualised some how, perhaps colored; user color should be assigned randomly from a set of defined colors.
-1. There should a reasonable limit on the number of changes we keep track of for an edit session.
+1. There should be a reasonable limit on the number of changes we keep track of for an edit session.
 
 ## Activities to track
 1. Cursor movements to another line. I don't think it worth while to track cursor movements in a single line, but we may do so if necessary.
