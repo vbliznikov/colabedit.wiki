@@ -17,7 +17,7 @@ Picture 2 ![line merge contexts](_pics/context-mapping.model.png)
 ## Problems
 We have two, not so easy, tasks at hand: 1) visualize changes from other collaborators in near realtime (i.e. as soon as possible), 2) perform smart and usefull merges on potentially conflicting changes (computation intensive operation). 
 
-It seems that task2) should not be performed too often, perhaps it should be done explicitly... or at least at line level, not words or symbols. Another problem is how to show changes made by others, especially in the same line I'm working with. The first that comes to mind is just to split line at show others changes above, for example, see picture 3.
+It seems that task2) should not be performed too often, perhaps it should be done explicitly... or at least at line level, not words or symbols. Another problem is how to show changes made by others, especially in the same line I'm working with. The first that comes to mind is just to split line and show others changes above, for example, see picture 3.
 
 Picture 3 ![simultaneous line editing sessions](_pics/sync-line-edit.view.png)
 
