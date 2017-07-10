@@ -6,8 +6,6 @@
 1. Changes from different users may arrive to the server in any order.
 1. We should try to avoid confilicts (when one user overwrites changes made by others) as long as we can and merge changes smoothly.
 
-## Implications
-
 ## Design decisions
 1. We treat **document as a versioned object**. Each _change_ in a document _creates a_ new document _version_.
 1. Document _version_ is sollely _based on_ a document _state_, in other words: a) identical changes results in identical document state and b) identical document states results in the same document version.
