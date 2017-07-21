@@ -1,6 +1,6 @@
 
 # Conflict resolution model
-This documents present a short outline of **version based approach** which is an slternative to the lock-based approach presented in  **[Problem analysis](Problem-analysis)** document. _Note: This approach borrows patterns and object model from **Git** dvcs._
+This documents present a short outline of **version based approach** which is an alternative to the lock-based approach presented in  **[Problem analysis](Problem-analysis)** document. _Note: This approach borrows patterns and object model from **Git** dvcs._
 
 Picture 1: ![text-file-representation](_pics/text-file-state.model.png)
 
